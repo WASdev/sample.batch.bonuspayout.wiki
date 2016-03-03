@@ -8,6 +8,12 @@
 
 * [Why Java Batch](https://developer.ibm.com/wasdev/docs/java-batch/) - Quick summary of the full batch function.
 
+### Samples
+
+* [The sleepy batchlet sample](https://github.com/WASdev/sample.batch.sleepybatchlet) Simple, doesn't use any 
+management features.
+* [The BonusPayout sample](https://github.com/WASdev/sample.batch.bonuspayout) More complicated sample.  Includes a chunk step using Derby DB, shows checkpoint, restart, batch management features such as the batchManager CLI, along with WDT and Maven integration.
+
 ### Other articles
 
 * [WP102600](https://www.ibm.com/support/techdocs/atsmastr.nsf/WebIndex/WP102600) - How to configure to run specific jobs on specific servers in a multi-server environment.  Uses WLM classification on z/OS as the example, but the idea applies more generally.
@@ -26,7 +32,6 @@
 
 ### Other Links
 
-* [The sleepy batchlet sample](https://github.com/WASdev/sample.batch.sleepybatchlet) Uses just the Batch 1.0 API, and no management features.
 * Track work on the [Batch 1.1 specification efforts](https://github.com/WASdev/standards.jsr352.batch-spec/wiki)
 * [Some links](https://github.com/WASdev/sample.batch.bonuspayout/wiki/WebSphereComputeGridJavaBatch) to IBM's proprietary Java batch support, predating the JSR 352 standard.
 
