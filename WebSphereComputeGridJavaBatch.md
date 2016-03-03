@@ -7,4 +7,5 @@ Likewise, many of the operational capabilities including scaling into a multi se
 Now that we've gotten past those disclaimers, (intended to avoid confusion), here are some links to the proprietary "Compute Grid" - based Java batch function in WebSphere Application Server traditional.
 
 * [KnowledgeCenter home](http://www.ibm.com/support/knowledgecenter/SSFVRM_8.0.0/as_ditamaps/welcome_cg80.html)
-* [WP101783](https://www.ibm.com/support/techdocs/atsmastr.nsf/WebIndex/WP101783) - White paper document collection - Some of the broader points about modernizing mainframe batch using Java still apply though the finer details are different in Liberty Batch.
+* [WP101783](https://www.ibm.com/support/techdocs/atsmastr.nsf/WebIndex/WP101783) - White paper document collection 
+  * Some of the broader points about modernizing mainframe batch using Java still apply though the finer details are different in Liberty Batch.
