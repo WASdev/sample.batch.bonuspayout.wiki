@@ -18,19 +18,20 @@
 
 * [Inline JSL article](https://developer.ibm.com/wasdev/docs/liberty-batch-inline-jsl/) - Break out your job definition (XML) from the rest of your application.
 
-### Other links
-
-* [Doctor Batch repo](https://github.com/zblservices/doctorbatch.io) - An external (not IBM) repo showing several Java batch-related things:  a pattern for mediating across both Compute Grid and JSR 352 interfaces, some sample readers/writers using JZOS libraries to do typical I/O on z/OS, some ODM integration.
-
 ### Reference
 
 * Official [Liberty Batch documentation](https://www.ibm.com/support/knowledgecenter/SSD28V_8.5.5/com.ibm.websphere.wlp.doc/ae/twlp_container_batch.html) in Knowledge Center.
 
 * Official [WDT Batch tools documentation](https://www.ibm.com/support/knowledgecenter/SSD28V_8.5.5/com.ibm.websphere.wdt.doc/topics/t_container_batch.htm) in Knowledge Center.
 
-### Sample
+
+### Other samples
 
 * [The sleepy batchlet sample](https://github.com/WASdev/sample.batch.sleepybatchlet) is a simpler sample using just the Java Batch 1.0 API, without the managed batch features.
+
+### Other links
+
+* [Doctor Batch repo](https://github.com/zblservices/doctorbatch.io) - An external (not IBM) repo showing several Java batch-related things:  a pattern for mediating across both Compute Grid and JSR 352 interfaces, some sample readers/writers using JZOS libraries to do typical I/O on z/OS, some ODM integration.
 
 ### Older Material
 
