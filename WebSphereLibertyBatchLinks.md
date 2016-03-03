@@ -24,10 +24,12 @@
 
 * Official [WDT Batch tools documentation](https://www.ibm.com/support/knowledgecenter/SSD28V_8.5.5/com.ibm.websphere.wdt.doc/topics/t_container_batch.htm) in Knowledge Center.
 
-
 ### Other samples
 
 * [The sleepy batchlet sample](https://github.com/WASdev/sample.batch.sleepybatchlet) is a simpler sample using just the Java Batch 1.0 API, without the managed batch features.
+
+### Ongoing specification efforts (Batch 1.1)
+* [Start here](https://github.com/WASdev/standards.jsr352.batch-spec/wiki)
 
 ### Other links
 
