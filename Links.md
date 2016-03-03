@@ -1,4 +1,4 @@
-# Links to all things related to WebSphere Liberty Batch
+# WebSphere Liberty Batch Links
 
 ## Start here
 
@@ -6,11 +6,11 @@
 
 ## Other articles
 
-* [WP102600](https://www.ibm.com/support/techdocs/atsmastr.nsf/WebIndex/WP102600) - Shows how to customize servers to run certain jobs (but not others) in a multi-server environment, using as an example a sample approach to classifying servers using the WLM component on the z/OS platform.
-
+* [WP102600](https://www.ibm.com/support/techdocs/atsmastr.nsf/WebIndex/WP102600) - Shows how to customize servers to run certain jobs (but not others) in a multi-server environment.  As an example we construct a pattern where jobs are dispatched to one of several servers which are differently classified using the WLM component on the z/OS platform.  (The essential idea can be applied across platforms, thouh not the execution).
 
 ## Reference
 
+* Official [Liberty Batch documentation](https://www.ibm.com/support/knowledgecenter/SSD28V_8.5.5/com.ibm.websphere.wlp.doc/ae/twlp_container_batch.html) in Knowledge Center.
 
 ## Sample
 
