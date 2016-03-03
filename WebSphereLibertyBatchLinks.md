@@ -24,4 +24,4 @@
 
 ### Older Material
 
-* [/wiki/WebSphereComputeGridJavaBatch](Link) to some material about the proprietary Java batch API in WebSphere traditional that was an ancestor of the JSR 352 standard.
+* [Link](/wiki/WebSphereComputeGridJavaBatch) to some material about the proprietary Java batch API in WebSphere traditional that was an ancestor of the JSR 352 standard.
