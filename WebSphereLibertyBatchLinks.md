@@ -24,17 +24,13 @@
 
 * Official [WDT Batch tools documentation](https://www.ibm.com/support/knowledgecenter/SSD28V_8.5.5/com.ibm.websphere.wdt.doc/topics/t_container_batch.htm) in Knowledge Center.
 
-### Other samples
+### Other Links
 
 * [The sleepy batchlet sample](https://github.com/WASdev/sample.batch.sleepybatchlet) Uses just the Batch 1.0 API, and no management features.
+* Track work on the [Batch 1.1 specification efforts](https://github.com/WASdev/standards.jsr352.batch-spec/wiki)
+* [Some links](https://github.com/WASdev/sample.batch.bonuspayout/wiki/WebSphereComputeGridJavaBatch) to IBM's proprietary Java batch support, predating the JSR 352 standard.
 
-### Ongoing specification efforts (Batch 1.1)
-* [Start here](https://github.com/WASdev/standards.jsr352.batch-spec/wiki)
-
-### Other links
+### External (non-IBM) links
 
 * [Doctor Batch repo](https://github.com/zblservices/doctorbatch.io) - An external (not IBM) repo showing several Java batch-related things:  a pattern for mediating across both Compute Grid and JSR 352 interfaces, some sample readers/writers using JZOS libraries to do typical I/O on z/OS, some ODM integration.
 
-### Older Material
-
-* [Some links](https://github.com/WASdev/sample.batch.bonuspayout/wiki/WebSphereComputeGridJavaBatch) to IBM's proprietary Java batch support, predating the JSR 352 standard.
