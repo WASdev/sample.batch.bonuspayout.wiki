@@ -14,7 +14,7 @@
 
 * [WP102626](http://www.ibm.com/support/techdocs/atsmastr.nsf/WebIndex/WP102626) - Constructing a multi-server topology for dispatching and executing jobs in Liberty.
 
-* [WP102603](http://www.ibm.com/support/techdocs/atsmastr.nsf/WebIndex/WP102603) - A tour of "Batch Events" published to a JMS topic hierarchy which you can subscribe to for various types of monitoring.
+* [WP102603](http://www.ibm.com/support/techdocs/atsmastr.nsf/WebIndex/WP102603) - A tour of "Batch Events" published to a JMS topic hierarchy.  Subscribe to monitor job execution. 
 
 * [Inline JSL article](https://developer.ibm.com/wasdev/docs/liberty-batch-inline-jsl/) - Break out your job definition (XML) from the rest of your application.
 
@@ -26,7 +26,7 @@
 
 ### Other samples
 
-* [The sleepy batchlet sample](https://github.com/WASdev/sample.batch.sleepybatchlet) is a simpler sample using just the Java Batch 1.0 API, without the managed batch features.
+* [The sleepy batchlet sample](https://github.com/WASdev/sample.batch.sleepybatchlet) Uses just the Batch 1.0 API, and no management features.
 
 ### Ongoing specification efforts (Batch 1.1)
 * [Start here](https://github.com/WASdev/standards.jsr352.batch-spec/wiki)
