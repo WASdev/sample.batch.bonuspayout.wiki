@@ -2,19 +2,19 @@
 
 * [WDT Batch quickstart demo video](https://developer.ibm.com/wasdev/docs/write-java-batch-application-using-developer-tools/)
 
-* [Create your first batch app in WDT](https://developer.ibm.com/wasdev/docs/creating-simple-java-batch-application-using-websphere-developer-tools/) - Also includes instructions on installing WDT itself and pointing it to a Liberty runtime.
+* [Create your first batch app in WDT](https://developer.ibm.com/wasdev/docs/creating-simple-java-batch-application-using-websphere-developer-tools/) - Includes WDT and Liberty install instructions!
 
-* [WP102544](https://www.ibm.com/support/techdocs/atsmastr.nsf/WebIndex/WP102544) - A nice set of documents giving a complete view of WebSphere Liberty Batch, at different levels of detail from overview to in-depth.
+* [WP102544](https://www.ibm.com/support/techdocs/atsmastr.nsf/WebIndex/WP102544) - Complete view of WebSphere Liberty Batch, from executive summary to hands-on getting started walkthrough.
 
-* [Why Java Batch](https://developer.ibm.com/wasdev/docs/java-batch/) - Another quick summary of the full feature set, in a single article.
+* [Why Java Batch](https://developer.ibm.com/wasdev/docs/java-batch/) - Quick summary of the full batch function.
 
 ### Other articles
 
-* [WP102600](https://www.ibm.com/support/techdocs/atsmastr.nsf/WebIndex/WP102600) - Shows how to customize servers to run specific jobs on specific servers in a multi-server environment.  Uses WLM classification on the z/OS platform as an example, though the idea applies more generally.
+* [WP102600](https://www.ibm.com/support/techdocs/atsmastr.nsf/WebIndex/WP102600) - How to configure to run specific jobs on specific servers in a multi-server environment.  Uses WLM classification on z/OS as the example, but the idea applies more generally.
 
-* [WP102626](http://www.ibm.com/support/techdocs/atsmastr.nsf/WebIndex/WP102626) - Thoughts on constructing a topology for dispatch and execution of jobs across multiple Liberty servers.
+* [WP102626](http://www.ibm.com/support/techdocs/atsmastr.nsf/WebIndex/WP102626) - Constructing a multi-server topology for dispatching and executing jobs in Liberty.
 
-* [WP102603](http://www.ibm.com/support/techdocs/atsmastr.nsf/WebIndex/WP102603) - A tour of "Batch Events" which can be published to a JMS topic hierarchy to enable various types of monitoring by your subscribers.
+* [WP102603](http://www.ibm.com/support/techdocs/atsmastr.nsf/WebIndex/WP102603) - A tour of "Batch Events" published to a JMS topic hierarchy which you can subscribe to for various types of monitoring.
 
 * [Inline JSL article](https://developer.ibm.com/wasdev/docs/liberty-batch-inline-jsl/) - Break out your job definition (XML) from the rest of your application.
 
