@@ -24,6 +24,9 @@ management features.
 
 * [Inline JSL article](https://developer.ibm.com/wasdev/docs/liberty-batch-inline-jsl/) - Break out your job definition (XML) from the rest of your application.
 
+* [Scaling to multiple servers](http://www.ibm.com/developerworks/websphere/library/techarticles/1605_hoots-trs/1605_hoots.html) - Set up a multiserver environment for processing batch jobs with IBM WebSphere Liberty Java Batch:
+
+
 ### Reference
 
 * Official [Liberty Batch documentation](https://www.ibm.com/support/knowledgecenter/SSD28V_8.5.5/com.ibm.websphere.wlp.doc/ae/twlp_container_batch.html) in Knowledge Center.
@@ -36,6 +39,10 @@ management features.
 * [Some links](https://github.com/WASdev/sample.batch.bonuspayout/wiki/WebSphereComputeGridJavaBatch) to IBM's proprietary Java batch support, predating the JSR 352 standard.
 
 ### External (non-IBM) links
+
+*Disclaimer*: Please note that, for the non-IBM content, IBM is not responsible for the accuracy and the completeness of the information provided.
+
+* [Quick tour of Java Batch API](https://blogs.oracle.com/arungupta/entry/batch_applications_in_java_ee) - An external (Oracle) blog post highlighting some basic constructs of the Batch API with some example snippets.
 
 * [Doctor Batch repo](https://github.com/zblservices/doctorbatch.io) - An external (not IBM) repo showing several Java batch-related things:  a pattern for mediating across both Compute Grid and JSR 352 interfaces, some sample readers/writers using JZOS libraries to do typical I/O on z/OS, some ODM integration.
 
