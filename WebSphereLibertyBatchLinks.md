@@ -4,9 +4,9 @@
 
 * [Create your first batch app in WDT](https://developer.ibm.com/wasdev/docs/creating-simple-java-batch-application-using-websphere-developer-tools/) - Includes WDT and Liberty install instructions!
 
-* [WP102544](https://www.ibm.com/support/techdocs/atsmastr.nsf/WebIndex/WP102544) - Complete view of WebSphere Liberty Batch, from executive summary to hands-on getting started walkthrough.  Also includes a set of links to other whitepapers and articles.
-
 * [Why Java Batch](https://developer.ibm.com/wasdev/docs/java-batch/) - Quick summary of the full batch function.
+
+* [WP102544](https://www.ibm.com/support/techdocs/atsmastr.nsf/WebIndex/WP102544) - Complete view of WebSphere Liberty Batch, from executive summary to hands-on getting started walkthrough.  Also includes a set of links to other whitepapers and articles.
 
 ### Samples
 
