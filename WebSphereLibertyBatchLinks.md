@@ -6,7 +6,7 @@
 
 * [Why Java Batch](https://developer.ibm.com/wasdev/docs/java-batch/) - Quick summary of the full batch function.
 
-* [WP102544](http://www.ibm.com/support/techdocs/atsmastr.nsf/WebIndex/WP102544) - Complete view of WebSphere Liberty Batch, from executive summary to hands-on getting started walkthrough.  Also includes a set of links to other whitepapers and articles.
+* [Techdoc Library](http://www.ibm.com/support/techdocs/atsmastr.nsf/WebIndex/WP102544) - Starts with **WP102544**, a complete view of WebSphere Liberty Batch, from executive summary to hands-on getting started walkthrough.    Includes a full set of links to a variety of other whitepapers and articles.
 
 ### Samples
 
