@@ -33,11 +33,15 @@ management features.
 
 * Official [WDT Batch tools documentation](https://www.ibm.com/support/knowledgecenter/SSD28V_8.5.5/com.ibm.websphere.wdt.doc/topics/t_container_batch.htm) in Knowledge Center.
 
+### Essentials for command-line (batchManager) users!
+
+* Don't use the CLI without our [Bash completion](https://github.com/WASdev/util.bash.completion) (tab assist) for the batchManager command line interface [here], (along with other Liberty Bash completion like for the **server** command).
+
 ### Other Links
 
 * Track work on the [Batch 1.1 specification efforts](https://github.com/WASdev/standards.jsr352.batch-spec/wiki)
 * [Some links](https://github.com/WASdev/sample.batch.bonuspayout/wiki/WebSphereComputeGridJavaBatch) to IBM's proprietary Java batch support, predating the JSR 352 standard.
-* Get [Bash completion](https://github.com/WASdev/util.bash.completion) (tab assist) for the batchManager command line interface [here], (along with other Liberty Bash completion like for the **server** command).
+
 
 ### External (non-IBM) links
 
