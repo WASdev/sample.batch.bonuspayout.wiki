@@ -29,9 +29,9 @@ management features.
 
 ### Reference
 
-* Official [Liberty Batch documentation](https://www.ibm.com/support/knowledgecenter/SSD28V_8.5.5/com.ibm.websphere.wlp.doc/ae/twlp_container_batch.html) in Knowledge Center.
+* Official [Liberty Batch documentation](https://www.ibm.com/support/knowledgecenter/SSAW57_liberty/com.ibm.websphere.wlp.doc/ae/twlp_container_batch.html) in Knowledge Center.
 
-* Official [WDT Batch tools documentation](https://www.ibm.com/support/knowledgecenter/SSD28V_8.5.5/com.ibm.websphere.wdt.doc/topics/t_container_batch.htm) in Knowledge Center.
+* Official [WDT Batch tools documentation](https://www.ibm.com/support/knowledgecenter/SSAW57_liberty/com.ibm.websphere.wdt.doc/topics/t_container_batch.htm) in Knowledge Center.
 
 ### Essentials for command-line (batchManager) users!
 
