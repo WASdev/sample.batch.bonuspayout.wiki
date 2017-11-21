@@ -47,7 +47,5 @@ management features.
 
 *Disclaimer*: Please note that, for the non-IBM content, IBM is not responsible for the accuracy and the completeness of the information provided.
 
-* [Quick tour of Java Batch API](https://blogs.oracle.com/arungupta/entry/batch_applications_in_java_ee) - An external (Oracle) blog post highlighting some basic constructs of the Batch API with some example snippets.
-
 * [Doctor Batch repo](https://github.com/zblservices/doctorbatch.io) - An external (not IBM) repo showing several Java batch-related things:  a pattern for mediating across both Compute Grid and JSR 352 interfaces, some sample readers/writers using JZOS libraries to do typical I/O on z/OS, some ODM integration.
 
