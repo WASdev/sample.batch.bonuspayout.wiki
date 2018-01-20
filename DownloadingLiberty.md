@@ -6,7 +6,7 @@
 
 There are lots of ways to install WebSphere Liberty. 
 
-To download just the Liberty runtime, go to the [wasdev.net Downloads page][wasdev], and choose between the [latest version of the runtime][wasdev-latest] or the [latest beta][wasdev-beta]. You can also download Liberty via [Eclipse and WDT](https://developer.ibm.com/wasdev/downloads/liberty-profile-using-eclipse/)
+To download just the Liberty runtime, go to the [wasdev.net Downloads page][wasdev], and choose between the [latest version of the runtime][wasdev-latest] or the [latest beta][wasdev-beta]. You can also download Liberty via [Eclipse and WDT](https://developer.ibm.com/wasdev/downloads/liberty-profile-using-eclipse/).
 
 There are several convenience archives for downloading pre-defined content groupings to choose from.  And you can always later add additional features from the repository using the [installUtility][installUtility] or the [maven][maven-plugin]/[Gradle][gradle-plugin] plugins.
 
