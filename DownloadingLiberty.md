@@ -1,6 +1,6 @@
 # Downloading Liberty
 
-***NOTE:***  There is no need to download and install WAS Liberty to run this sample.   You can use the [maven integration](Maven-integration.md) to download one to run the sample against.
+***NOTE:***  There is no need to download and install WAS Liberty to run this sample.   You can use the [maven build](MavenBuild.md) which automatically downloads one to run the sample against.
 
 ## Instructions
 
