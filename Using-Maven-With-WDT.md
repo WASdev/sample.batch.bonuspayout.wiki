@@ -17,10 +17,12 @@ There's nothing special about the sequences detailed here.  The idea is just to 
 1. Start the server from WDT 
 1. make app change, then save (watch app get updated)
 1. Run job in WDT (detailed in [previous instructions][wdt]), and observe new effects)
-1. Note WDT's application update **does NOT** re-execute the integration tests.
-	* To do so, go to the command-line and do:  
-	`$ mvn failsafe:integration-test`
-	* **Note:** we're just running this goal from the failsafe plugin, **and NOT** the full `mvn integration-test`
+    * **Note:** WDT's application update **does NOT** re-execute the integration tests.
+1. To run the integration tests, go to the command-line and do: 
+    ```bash
+    $ mvn failsafe:integration-test
+    ```
+    * **Note:** we're just running this goal from the failsafe plugin, **and NOT** the full `mvn integration-test`
 1. Make another change, save.
 1. Run the integration tests again (run them first this time). 
 1. Run the job in WDT again
@@ -31,7 +33,9 @@ There's nothing special about the sequences detailed here.  The idea is just to 
 Say you have iterated through the above, and are happy with your updates and are ready to package and build a new application binary (and server package). 
  
 1. Do a full Maven build:
-`$ mvn clean install`
+```bash
+$ mvn clean install
+```
 
 This will stop the server, wipe out and replace your WLP install with a clean installation, run the integration tests, and produce new binaries.
 	
