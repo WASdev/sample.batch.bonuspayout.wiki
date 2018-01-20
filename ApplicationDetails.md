@@ -146,4 +146,4 @@ You can see this by doing (from the directory that contains your 'wlp' install d
 
 ## Links
 
-* Jump to [main page](/README.md)
+* Jump to [Home page](Home)
