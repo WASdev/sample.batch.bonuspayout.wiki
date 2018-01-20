@@ -12,7 +12,7 @@ In addition to compiling and packaging the Java application into a WAR, the Mave
 
 The [Liberty maven plugin](https://github.com/WASdev/ci.maven) is used to install Liberty, add the required features, and start and stop the server during the integration tests.   
 
-In addition, it is designed to allow for [use in a WebSphere Developer Tools (WDT) environment](../Using-WDT.md) and the Maven environment at the same time.
+In addition, it is designed to allow for [use in a WebSphere Developer Tools (WDT) environment](../Using-WDT) and the Maven environment at the same time.
 
 ## Running with maven
 
@@ -117,6 +117,6 @@ In general, this can be dealt with simply by stopping the *BonusPayout* server, 
 ## Links
 
 * Jump to [main page](..)
-* On to [Using WDT](../Using-WDT.md)
+* On to [Using WDT](../Using-WDT)
 * The [Liberty maven plugin](https://github.com/WASdev/ci.maven)
 
