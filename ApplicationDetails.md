@@ -1,6 +1,6 @@
 # Bonus Payout in detail
 
-The [BonusPayoutJob.xml](../batch-bonuspayout-application/src/main/resources/META-INF/batch-jobs/BonusPayoutJob.xml) is structured in 3 steps:   
+The [BonusPayoutJob.xml](../../blob/master/src/main/resources/META-INF/batch-jobs/BonusPayoutJob.xml) is structured in 3 steps:   
 
 1. The first step, **generate**, is a batchlet step which generates some random values (representing account balances), and writes them into a text file in CSV format.
 
@@ -10,7 +10,7 @@ The [BonusPayoutJob.xml](../batch-bonuspayout-application/src/main/resources/MET
 For each record, in confirms that the value now read from the database table corresponds to the value in the generated text file, plus the bonus amount.  It also confirms that steps 1 and 2 have written the same number of records. 
 ## SimpleBonusPayoutJob - A simplified sample
 
-We provide a simplified job definition [SimpleBonusPayoutJob.xml](../batch-bonuspayout-application/src/main/resources/META-INF/batch-jobs/SimpleBonusPayoutJob.xml) which only includes the first two steps of the BonusPayoutJob.
+We provide a simplified job definition [SimpleBonusPayoutJob.xml](../../blob/master/src/main/resources/META-INF/batch-jobs/SimpleBonusPayoutJob.xml) which only includes the first two steps of the BonusPayoutJob.
 
 Though the third step, **validation**, of **BonusPayoutJob** provides a way to force a failure and demonstrate restart, and makes the job more interesting overall, it does make the sample signficantly more complicated.
 
@@ -25,7 +25,7 @@ Note there is no separate application for SimpleBonusPayoutJob, it's just anothe
 ## Application database tables
 
 The application table, **BONUSPAYOUT.ACCOUNT**, used in the 2nd and 3rd steps, is defined by the DDL in the 
-[batch-bonuspayout-wlpcfg/shared/resources/ddls](batch-bonuspayout-wlpcfg/shared/resources/ddls) directory, e.g.  [BonusPayout.derby.ddl](batch-bonuspayout-wlpcfg/shared/resources/ddls/BonusPayout.derby.ddl)
+[ddls](../../blob/master/ddls) directory, e.g.  [BonusPayout.derby.ddl](../../blob/master/ddls/BonusPayout.derby.ddl)
 
 
 ## Job Parameters - detailed look
@@ -147,6 +147,10 @@ You can see this by doing (from the directory that contains your 'wlp' install d
 
 # Change History
 
+## January 2018, (for maven-liberty-plugin 2.0)
+* Major restructure to leverage WDT Maven support 
+* Updated POM version to **2.0-SNAPSHOT**
+
 ## November 2015, (for maven-liberty-plugin 1.1)
 
 * Another major restructure to leverage the maven-liberty-plugin to install Liberty and needed features, and to better integrate Maven and WDT
@@ -154,7 +158,7 @@ You can see this by doing (from the directory that contains your 'wlp' install d
 
 ## August 2015, (for 8.5.5.6 GA)
 
-* Restructured project to match [https://github.com/WASdev/sample.async.websocket
+* Restructured project to match [https://github.com/WASdev/sample.async.websocket](https://github.com/WASdev/sample.async.websocket)
 * Abandoned the pre-packaged server 
 
 
