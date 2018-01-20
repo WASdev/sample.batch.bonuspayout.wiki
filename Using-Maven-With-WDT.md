@@ -53,7 +53,7 @@ You can see them both here:
 
 ![serverConfig Image](images/serverConfig.png)  
 
-The top one is the [src/main/liberty/config/server.xml](../src/main/liberty/config/server.xml) file that is versioned with your Git repostiory.
+The top one is the [src/main/liberty/config/server.xml](../blob/master/src/main/liberty/config/server.xml) file that is versioned with your Git repostiory.
 
 The bottom one is derived by the WDT Maven plugin, and is the config that the Liberty server actually runs against.
 If you open it up you'll see it it lives within the **target** subdirectory of the repository root.
@@ -77,11 +77,11 @@ If you've worked through this sample up until now these will help reinforce what
 **Note**: the current sample has a couple differences, most importantly the need to do a Maven build **before** importing the project into WDT.   Also we do **Run As -> Java EE Batch Job** rather than ** Run On Server**.
 
 ## Links
-* Jump to [main page](/README.md)
-* Back to [Maven integration](/docs/Maven-integration.md)
-* Back to [Using WDT]()
+* Jump to [Home page](Home)
+* Back to [Using Maven](Using-Maven)
+* Back to [Using WDT](Using-WDT)
 
 
-[wdt]: /docs/Using-WDT.md  "Using WDT"
+[wdt]: Using-WDT  "Using WDT"
 [wdt-mvn-1]: https://developer.ibm.com/wasdev/blog/2017/06/28/wdt-in-eclipse-and-maven-integration "WDT in Eclipse and Maven integration"
 [wdt-mvn-2]: https://developer.ibm.com/wasdev/docs/building-liberty-apps-maven-in-eclipse/ "Building and running Liberty apps with Maven in Eclipse"
