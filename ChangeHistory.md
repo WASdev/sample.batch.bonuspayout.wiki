@@ -26,3 +26,7 @@
 * Renamed application DB table to BONUSPAYOUT.ACCOUNT
 * Changed default for *dsJNDI* String to use a **java:comp/env** lookup with resource reference (and removed *useGlobalJNDI* parameter).  This parameter value can be a global one or one of the supported, standard scopes such as **java:comp/env/**
 * Adjusted defaulting of *generateFileNameRoot* in **BonusPayoutUtils.java**
+
+## Links
+
+* Jump to [Home page](Home)
