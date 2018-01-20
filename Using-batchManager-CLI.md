@@ -1,8 +1,8 @@
 # Running on the command line
 
 * Control the server [directly from the command line](#running-on-the-command-line) for manual testing.
-* Use [maven](../Using-Maven) to control and manipulate the server for use in automated builds to support continuous integration.
-* Use [Eclipse and WDT](../Using-WDT) for development in an IDE with live, incremental updates to your application without restarting the server
+* Use [maven](Using-Maven) to control and manipulate the server for use in automated builds to support continuous integration.
+* Use [Eclipse and WDT](Using-WDT) for development in an IDE with live, incremental updates to your application without restarting the server
 
 ## Setup
 
