@@ -33,5 +33,5 @@ E.g.:
 
 ## Links
 
-* Jump to [Home page](../)
+* Jump to [Home page](Home)
 
