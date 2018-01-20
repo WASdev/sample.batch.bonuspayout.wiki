@@ -116,7 +116,7 @@ In general, this can be dealt with simply by stopping the *BonusPayout* server, 
 
 ## Links
 
-* Jump to [main page](..)
+* Jump to [Home page](Home)
 * On to [Using WDT](../Using-WDT)
 * The [Liberty maven plugin](https://github.com/WASdev/ci.maven)
 
