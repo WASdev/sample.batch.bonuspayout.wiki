@@ -100,15 +100,15 @@ Finally, execute these steps:
 
 Now that you have imported the project and run the job successfully, it's time to start experimenting, by modifying the application.
 
-Continue on to [Using Maven and WDT together](/docs/Maven-WDT.md) for more details.
-
-## Links
-* Jump to [main page](/README.md)
-* On to [Using Maven and WDT together](/docs/Maven-WDT.md)
-* Back to [Maven integration](/docs/Maven-integration.md)
+Continue on to [Using Maven and WDT together](Using-Maven-With-WDT) for more details.
 
 ## Further Reading
 * [WDT in Eclipse and Maven integration](https://developer.ibm.com/wasdev/blog/2017/06/28/wdt-in-eclipse-and-maven-integration)
 * [Building and running Liberty apps with Maven in Eclipse](https://developer.ibm.com/wasdev/docs/building-liberty-apps-maven-in-eclipse/) 
 
+
+## Links
+* Jump to [main page](Home)
+* On to [Using Maven and WDT together](Using-Maven-With-WDT)
+* Back to [Maven integration](Using-Maven)
 
