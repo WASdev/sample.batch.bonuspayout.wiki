@@ -106,6 +106,5 @@ $ export WLP_OUTPUT_DIR=$WLP_USER_DIR/target
 
 ## Links
 
-* Jump to [main page](..)
-
+* Jump to [Home page](../)
 
