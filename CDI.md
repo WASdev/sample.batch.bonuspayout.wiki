@@ -1,4 +1,6 @@
-## Some notes
+## NOT NECESSARY !!!
+
+### Older instructions
 
 Below were some older instructions needed when using a **beans.xml** which was an instance of the older (1.0) XSD.  No need with a beans.xml which is an instance of a newer XSD.   (The WDT import uses the schema level to decide which facet to assign the project.)
 
