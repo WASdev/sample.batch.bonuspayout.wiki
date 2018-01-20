@@ -1,5 +1,3 @@
-# Change History
-
 ## January 2018, (for maven-liberty-plugin 2.0)
 * Major restructure to leverage WDT Maven support 
 * Updated POM version to **2.0-SNAPSHOT**
