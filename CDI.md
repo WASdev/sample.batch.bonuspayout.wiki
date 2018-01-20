@@ -10,3 +10,6 @@ Below were some older instructions needed when using a **beans.xml** which was a
 	3. Make sure **Java Batch** is checked ( version 1.0)
 	4. Make sure **Context and dependency injection (CDI)** is checked (version 1.2)
 
+## Links
+
+* Jump to [Home page](Home)
