@@ -1,4 +1,4 @@
-# Using Maven and WDT together
+# The Point Of All This !
 
 Finally we get to our ultimate goal, and the whole point of structuring the project and importing it following the steps described up until now (see [previous instructions][wdt]).
 
@@ -24,7 +24,7 @@ There's nothing special about the sequences detailed here.  The idea is just to 
 1. Make another change, save.
 1. Run the integration tests again (run them first this time). 
 1. Run the job in WDT again
-1. Etc.....  
+1. Etc.   ... 
   
 #### Package via Maven
 
@@ -80,7 +80,6 @@ If you've worked through this sample up until now these will help reinforce what
 * Jump to [Home page](Home)
 * Back to [Using Maven](Using-Maven)
 * Back to [Using WDT](Using-WDT)
-
 
 [wdt]: Using-WDT  "Using WDT"
 [wdt-mvn-1]: https://developer.ibm.com/wasdev/blog/2017/06/28/wdt-in-eclipse-and-maven-integration "WDT in Eclipse and Maven integration"
