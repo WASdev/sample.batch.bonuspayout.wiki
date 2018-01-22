@@ -71,19 +71,31 @@ ChunkListener, and we also use the transient user data to pass the ResultSet bac
 
 The ItemReader stores values into the transient user data both in*open()* as well as in each *checkpointInfo()* invocation.  The ChunkListener's *beforeChunk()*  executes the query, and sets the ResultSet into the transient user data.  The ItemReader's *readItem()* then iterates through this chunk's ResultSet.
 
-### CDI integration
+## CDI integration
 
+In general, it is recommended that you use and leverage CDI in your batch applications.   Besides being useful today, we intend to continue to move in the direction of better integrating with CDI and better leveraging CDI in the future.
+
+However, since there are some gotchas here, we provide these constructs within this sample, to both show what is needed to use CDI, and to show a pattern for debugging whether CDI is or isn't being used when loading a given artifact.
+
+### Source 
 The sample shows that a CDI bean can be injected into a batch artifact.
 
-The ***GenerateDataBatchlet*** class contains a field ***AccountType acctType*** with a setter injection marked with the @PriorityAccount qualifier, defined within this sample (and note that ***PreferredAccountType*** is annotated with this qualifier). 
+First, since CDI will not inject other managed beans into your batch artifact unless the artifact itself is loaded as a CDI-managed bean, the ***GenerateDataBatchlet*** is annotated with the `@Dependent` "bean-definining annotation".  
 
+This tells CDI to recognize this class as a CDI-managed bean (batch artifacts are not automatically treated as managed beans otherwise).
+
+    @Dependent
     public class GenerateDataBatchlet implements Batchlet, BonusPayoutConstants {
     ...
+
+Now, the sample defines a field ***AccountType acctType***, which is initialized like so:
 
     /*
      * For CDI version of sample this will be injectable.
      */
     private AccountType acctType = new CheckingAccountType();
+
+In addition, we also define a setter injection 
 
     /*
      * Included for CDI version of sample.
@@ -93,15 +105,11 @@ The ***GenerateDataBatchlet*** class contains a field ***AccountType acctType***
         this.acctType = acctType;
     }
 
+and we also define within this sample a ***PreferredAccountType*** bean marked with this `@PriorityAccount` qualifier, (the qualifier is also defined also within this sample).
 
-Note that while the included server configuration uses:
+### Observing effects
 
-    <feature>cdi-1.2</feature>
-
-
-This feature may be removed and the application will be restarted, after which it will continue to work.
-
-You can see this by doing (from the directory that contains your 'wlp' install directory)
+Since the server configuration included in the sample includes the **cdi-1.2** feature, we can work through the following sequence to observe the different paths through the sample, with and without CDI:
 
 1.  submit job with predefined server config (including cdi-1.2)
 
@@ -123,7 +131,7 @@ You can see this by doing (from the directory that contains your 'wlp' install d
     ```
     $ tail $WLP_USER_DIR/servers/BonusPayout/logs/messages.log
     ...
-    [5/23/15 22:20:46:306 EDT] 00000028 com.ibm.ws.app.manager.AppMessageHelper    A CWWKZ0003I: The application BonusPayout-1.0 updated in 0.081 seconds.
+    [5/23/15 22:20:46:306 EDT] 00000028 com.ibm.ws.app.manager.AppMessageHelper    A CWWKZ0003I: The application batch-bonuspayout-application updated in 0.081 seconds.
     ```
 
 4.  submit job again
@@ -140,6 +148,7 @@ You can see this by doing (from the directory that contains your 'wlp' install d
     ...
     [5/23/15 22:21:27:546 EDT] 00000033 BonusPayout   I In GenerateDataBatchlet, using account code = CHK
     ```
+
 
 ## Links
 
