@@ -4,6 +4,10 @@
 * Use [maven](Using-Maven) to control and manipulate the server for use in automated builds to support continuous integration.
 * Use [Eclipse and WDT](Using-WDT) for development in an IDE with live, incremental updates to your application without restarting the server
 
+## Tips !!!
+
+* Don't use bash without using the [command line tools](https://github.com/WASdev/util.bash.completion) auto-complete shortcuts.  These provide tab-completion for the **server** and **batchManagement** commands!
+
 ## Setup
 
 These instructions assume you're running from the directory which holds your 'wlp' installation directory.
@@ -99,10 +103,6 @@ $ tail -f $WLP_USER_DIR/servers/BonusPayout/logs/console.log
 ```bash
 $ export WLP_OUTPUT_DIR=$WLP_USER_DIR/target
 ```
-
-## Tips
-
-* If you use bash, consider trying the [command line tools](https://github.com/WASdev/util.bash.completion), which provide tab-completion for the server and other commands.
 
 ## Links
 
