@@ -45,15 +45,12 @@ fileEncoding | *\<None\>* | Char encoding used to write text file generated in s
 ### What is the logic flow of this application?
 
 #### Note:
-One thing to keep in mind looking at the **BonusPayout** source is that we intend to provide a couple variants 
-of essentially the same application.   For example, we will likely next publish a variant which uses a 
-partitioned third step.  Some other variants would include different techniques for performing the DB query
-in the third step, and a variant using CDI as well.
+One thing to keep in mind looking at the **BonusPayout** source is that some of the constructs are structured to allow for later inheritance/extension.  In some cases the logic could be captured a bit more compactly if this were not the goal, so do keep this in mind in case it looks like the sample is unnecessarily complex.
 
-With this in mind, some of the constructs are structured to allow for later inheritance/extension.  In some cases
-the logic could be captured a bit more compactly if this were not the goal, so do keep this in mind in case it looks
-like the sample is unnecessarily complex.
+For example: there was a plan was to include a variant of this job with a partitioned third step, **validation**.  Though we haven't gotten around to it, still, this is part of the explanation for the class structure.  
 
+Feel free to use simpler constructs then, if you find the opportunity.
+ 
 ### Some key constructs:
 
 #### The number of records validated 
