@@ -10,7 +10,7 @@ In addition to compiling and packaging the Java application into a WAR, the Mave
 - Copies the WAR into the server config
 - Executes the integration tests and reports results
 
-The [Liberty maven plugin](https://github.com/WASdev/ci.maven) is used to install Liberty, add the required features, and start and stop the server during the integration tests.   
+The [Liberty maven plugin](https://github.com/WASdev/ci.maven), which will be downloaded and installed as part of executing the maven commands listed below, is used to install Liberty, add the required features, and start and stop the server during the integration tests.   
 
 In addition, it is designed to allow for [use in a WebSphere Developer Tools (WDT) environment](Using-WDT) and the Maven environment at the same time.
 
