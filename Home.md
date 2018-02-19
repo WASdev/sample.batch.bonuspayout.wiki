@@ -18,6 +18,6 @@
 [1]: https://github.com/WASdev/sample.batch.bonuspayout/wiki/Maven-integration.md "Running with Maven"
 [2]: https://github.com/WASdev/sample.batch.bonuspayout/wiki/Using-WDT.md "Using WDT"
 [3]: https://github.com/WASdev/sample.batch.bonuspayout/wiki/Maven-WDT.md "Maven with WDT"
-[4]: https://github.com/WASdev/sample.batch.bonuspayout/wiki/Running-manually-from-CLI.md "Running with CLI"
+[4]: https://github.com/WASdev/sample.batch.bonuspayout/wiki/Using-batchManager-CLI "Running with CLI"
 [5]: https://github.com/WASdev/sample.batch.bonuspayout/wiki/ApplicationDetails.md "App details"
 [6]: https://github.com/WASdev/sample.batch.bonuspayout/wiki/WebSphereLibertyBatchLinks "Liberty Batch links"
