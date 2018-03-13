@@ -15,7 +15,7 @@
 * [Other WebSphere Liberty Batch links][6]
 
 
-[1]: https://github.com/WASdev/sample.batch.bonuspayout/wiki/Maven-integration.md "Running with Maven"
+[1]: https://github.com/WASdev/sample.batch.bonuspayout/wiki/Using-Maven "Running with Maven"
 [2]: https://github.com/WASdev/sample.batch.bonuspayout/wiki/Using-WDT.md "Using WDT"
 [3]: https://github.com/WASdev/sample.batch.bonuspayout/wiki/Maven-WDT.md "Maven with WDT"
 [4]: https://github.com/WASdev/sample.batch.bonuspayout/wiki/Using-batchManager-CLI "Running with CLI"
