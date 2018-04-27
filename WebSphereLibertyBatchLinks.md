@@ -26,6 +26,7 @@ management features.
 
 * [Scaling to multiple servers](http://www.ibm.com/developerworks/websphere/library/techarticles/1605_hoots-trs/1605_hoots.html) - Set up a multiserver environment for processing batch jobs with IBM WebSphere Liberty Java Batch:
 
+* [IBM Workload Scheduler Plug-in for Liberty Batch](https://start.wa.ibmserviceengage.com/ibm/TWSSandbox/wa/wa_new_info.jsp?dmy=no&video=VF5TyZN-MP0&id=jsr352javabatch_info)
 
 ### Reference
 
