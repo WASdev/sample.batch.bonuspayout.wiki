@@ -84,7 +84,7 @@ Finally, execute these steps:
 1.  Select the `batch-bonuspayout-application` project
 2.  Find the Job definition (XML) in folder ***src/main/resources/META-INF/batch-jobs***.   
 	* **Note:** if you use Package Explorer view in the *Java* perspective you'll have a quicker route to this path than using the Enterprise Explorer in the default *Java EE* perspective.) 
-3.  Right-click on **BonusPayoutJob.xml ** and select *Run As->Java EE Batch Job*.
+3.  Right-click on **BonusPayoutJob.xml** and select *Run As->Java EE Batch Job*.
 4.  Most of the wizard will be pre-populated, except for the userid and password.
 5.  Supply the values:
 ```
