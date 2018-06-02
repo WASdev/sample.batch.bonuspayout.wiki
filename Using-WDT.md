@@ -100,7 +100,7 @@ Finally, execute these steps:
 
 Now that you have imported the project and run the job successfully, it's time to start experimenting, by modifying the application.
 
-Continue on to [Using Maven and WDT together](Using-Maven-With-WDT) for more details.
+Continue on to [Using WDT and Maven together](Using-WDT-With-Maven) for more details.
 
 ## Further Reading
 * [WDT in Eclipse and Maven integration](https://developer.ibm.com/wasdev/blog/2017/06/28/wdt-in-eclipse-and-maven-integration)
@@ -109,6 +109,6 @@ Continue on to [Using Maven and WDT together](Using-Maven-With-WDT) for more det
 
 ## Links
 * Jump to [main page](Home)
-* On to [Using Maven and WDT together](Using-Maven-With-WDT)
+* On to [Using WDT and Maven together](Using-WDT-With-Maven)
 * Back to [Maven integration](Using-Maven)
 
