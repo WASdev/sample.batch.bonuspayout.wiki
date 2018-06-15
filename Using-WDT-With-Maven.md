@@ -78,7 +78,7 @@ If you've worked through this sample up until now these will help reinforce what
 * [WDT in Eclipse and Maven integration][wdt-mvn-1]
 * [Building and running Liberty apps with Maven in Eclipse][wdt-mvn-2]
 
-**Note**: the current sample has a couple differences, most importantly the need to do a Maven build **before** importing the project into WDT.   Also we do **Run As -> Java EE Batch Job** rather than ** Run On Server**.
+**Note**: the current sample has a couple differences, most importantly the need to do a Maven build **before** importing the project into WDT.   Also we do **Run As -> Java EE Batch Job** rather than **Run On Server**.
 
 ## Links
 * Jump to [Home page](Home)
