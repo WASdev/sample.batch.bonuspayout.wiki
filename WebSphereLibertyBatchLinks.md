@@ -15,6 +15,7 @@
 * [The sleepy batchlet sample](https://github.com/WASdev/sample.batch.sleepybatchlet) Simple, doesn't use any 
 management features.
 * [The BonusPayout sample](https://github.com/WASdev/sample.batch.bonuspayout) More complicated sample.  Includes a chunk step using Derby DB, shows checkpoint, restart, batch management features such as the batchManager CLI, along with WDT and Maven integration.
+* [Sample scripts](https://github.com/WASdev/sample.batch.misc) Sample scripts for invoking batchManager and batchManagerZos to submit jobs.
 
 ### Other articles
 
