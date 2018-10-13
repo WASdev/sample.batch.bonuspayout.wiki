@@ -44,7 +44,7 @@ management features.
 
 ### Other Links
 
-* Track work on the [Batch 1.1 specification efforts](https://github.com/WASdev/standards.jsr352.batch-spec/wiki)
+* Link to the [JSR 352 specification project](https://github.com/WASdev/standards.jsr352.batch-spec/wiki)
 * [Some links](https://github.com/WASdev/sample.batch.bonuspayout/wiki/WebSphereComputeGridJavaBatch) to IBM's proprietary Java batch support, predating the JSR 352 standard.
 
 
