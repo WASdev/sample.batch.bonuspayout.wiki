@@ -60,6 +60,13 @@ Package server
 $ mvn package   
 ```
 
+Just create application DB tables (when server is down, to avoid Derby embedded lock contention).
+```bash
+$ mvn sql:execute@create-db
+```
+
+
+
 
 #### Running the tests      
 
