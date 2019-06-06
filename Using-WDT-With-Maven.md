@@ -5,9 +5,9 @@ Finally we get to our ultimate goal, and the whole point of structuring the proj
 ## Modifying the app
 
 You could modify the app in any number of ways:
-* You could cause the job to fail.   
+* You could cause the job to fail (e.g. by throwing an uncaught exception).
 * You could cause the job to complete with a different exit status, which would appear in the  
-***Java EE Batch Job Logs*** view in Eclipse.   (Search the app for `setExitStatus` to see where it's being set from now).
+***Java EE Batch Job Logs*** view in Eclipse.   Search the app for `jobCtx.setExitStatus` to see where it's being set from now (and note you want to call this on **JobContext** and not the analogous method on **StepContext**).
 * You could cause the job to log some additional information which would appear in the server logs (if using `System.out.println` or the job logs (if using **java.util.logging** logger methods). 
 
 ### Example sequence  

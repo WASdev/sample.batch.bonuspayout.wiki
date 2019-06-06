@@ -94,7 +94,7 @@ Finally, execute these steps:
 6.  You should see a dialog like the following showing that the job was successfully submitted.
 ![jobSubmitted Image](images/jobSubmitted.png)  
 	* Typically the response will occur quickly enough relative to the job execution that you will see its Batch Status as **STARTED** (though it's possible it could end up **COMPLETED** by then).  
-7. Leave the checkbox selected to go to the ***Java EE Batch Job Logs*** view afterwards, refreshing if necessary until the exit status shows as **YAYUH** (with default job parameters this will happen quickly).  The job has completed successfully !
+7. Leave the checkbox selected to go to the ***Java EE Batch Job Logs*** view afterwards, refreshing if necessary until the exit status shows as **COMPLETED** (with default job parameters this will happen quickly).  The job has completed successfully !
 
 ## Next steps
 
