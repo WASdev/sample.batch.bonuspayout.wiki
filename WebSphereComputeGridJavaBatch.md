@@ -10,5 +10,5 @@ Now that we've gotten past those disclaimers, (intended to avoid confusion), her
 * [WP101783](https://www.ibm.com/support/techdocs/atsmastr.nsf/WebIndex/WP101783) - White paper document collection 
   * Some of the broader points about modernizing mainframe batch using Java still apply though the finer details are different in Liberty Batch.
 * [Quick getting started config](https://www.ibm.com/developerworks/community/blogs/aimsupport/entry/how_to_configure_java_batch_environment_in_webSphere_application_server85?lang=en)
-* [KnowledgeCenter home](http://www.ibm.com/support/knowledgecenter/SSFVRM_8.0.0/as_ditamaps/welcome_cg80.html)
+* [KnowledgeCenter home](https://www.ibm.com/support/knowledgecenter/SS7K4U_9.0.5/com.ibm.websphere.zseries.doc/ae/cgrid_xdbsgrid.html)
 * [Some troubleshooting tips](https://www.ibm.com/developerworks/community/blogs/aimsupport/entry/websphere_java_batch_common_issues_and_how_to_troubleshoot?lang=en)
