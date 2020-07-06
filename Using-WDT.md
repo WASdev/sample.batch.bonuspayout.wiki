@@ -9,7 +9,7 @@ WDT also provides:
 
 # Installing
 
-Installing WDT on Eclipse is as simple as a drag-and-drop, but the process is explained [on wasdev.net][wasdev-wdt].
+Install Liberty Developer Tools via [Eclipse Marketplace](https://marketplace.eclipse.org/content/ibm-liberty-developer-tools).
 
 [wasdev-wdt]: https://developer.ibm.com/wasdev/downloads/liberty-profile-using-eclipse/
 
