@@ -15,6 +15,11 @@ The [Liberty maven plugin](https://github.com/WASdev/ci.maven), which will be do
 In addition, it is designed to allow for [use in a WebSphere Developer Tools (WDT) environment](Using-WDT) and the Maven environment at the same time.
 
 ## Running with maven
+### Dev mode
+
+```bash
+$ mvn pre-integration-test liberty:dev
+```
 
 ### From top-level
 
